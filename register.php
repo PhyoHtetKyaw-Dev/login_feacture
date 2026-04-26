@@ -8,7 +8,7 @@
         $password=$_POST['password'];
         $password=md5($password);
 
-        $checkEmail="SELECT * From users where email='$email'";
+        $checkEmail="SELECT * FROM users WHERE email='$email'";
         $result=$conn->query($checkEmail);
         if($result->num_rows>0){
             echo "Email Address Already Exists !";
